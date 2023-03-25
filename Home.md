@@ -1,0 +1,1 @@
+Welcome to the `Tin65` wiki! Here, you can see how all the devices work, configs configure, and the internal/external workings of the emulator itself.
